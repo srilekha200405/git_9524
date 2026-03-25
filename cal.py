@@ -1,0 +1,1 @@
+print("oscar computer education")
